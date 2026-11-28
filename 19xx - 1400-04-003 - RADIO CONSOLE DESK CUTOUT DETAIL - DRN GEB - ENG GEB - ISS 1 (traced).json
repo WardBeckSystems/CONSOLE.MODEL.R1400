@@ -1,0 +1,50 @@
+{
+ "drawing": "Consoles/Models/R1400/19xx - 1400-04-003 - RADIO CONSOLE DESK CUTOUT DETAIL - DRN GEB - ENG GEB - ISS 1.jpg",
+ "version": 1,
+ "trace": "_traces/8d0f1f6fda9bcd9d.svg",
+ "sheet": {
+  "number": "B 1400-04-003",
+  "title": "R1400 / RADIO CONSOLE / DESK CUTOUT DETAIL",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 270,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 19.4, 413.9, 305.3],
+ "outlines": {
+  "line": {"rings": 327, "straight": {"n": 3105, "mm": 7965.3}, "curved": {"n": 527, "mm": 1003.2}},
+  "text": {"rings": 281, "straight": {"n": 1837, "mm": 2201.9}, "curved": {"n": 576, "mm": 851.5}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [105.6, 166.7, 243.1, 243.8], "w": 137.5, "h": 77.1, "from": "ring"},
+  {"mm": [290.4, 91.1, 302.7, 97.2], "w": 12.3, "h": 6.0, "from": "ring"},
+  {"mm": [303.1, 90.9, 315.0, 96.9], "w": 11.9, "h": 6.0, "from": "ring"},
+  {"mm": [315.2, 90.5, 402.9, 96.9], "w": 87.7, "h": 6.5, "from": "ring"},
+  {"mm": [259.3, 71.9, 413.5, 90.7], "w": 154.2, "h": 18.8, "from": "ring"},
+  {"mm": [259.3, 66.1, 294.9, 72.5], "w": 35.6, "h": 6.4, "from": "ring"},
+  {"mm": [295.4, 45.8, 413.2, 72.1], "w": 117.9, "h": 26.3, "from": "ring"},
+  {"mm": [259.3, 59.6, 294.9, 65.9], "w": 35.6, "h": 6.3, "from": "ring"},
+  {"mm": [259.3, 53.1, 294.9, 59.4], "w": 35.6, "h": 6.3, "from": "ring"},
+  {"mm": [259.3, 46.4, 294.9, 52.9], "w": 35.6, "h": 6.5, "from": "ring"},
+  {"mm": [259.3, 33.7, 277.4, 46.2], "w": 18.1, "h": 12.5, "from": "ring"},
+  {"mm": [277.9, 40.2, 313.7, 46.0], "w": 35.8, "h": 5.8, "from": "ring"},
+  {"mm": [314.1, 33.0, 325.4, 45.8], "w": 11.2, "h": 12.8, "from": "ring"},
+  {"mm": [325.6, 33.0, 397.0, 45.6], "w": 71.5, "h": 12.5, "from": "ring"},
+  {"mm": [397.5, 32.8, 413.2, 45.3], "w": 15.8, "h": 12.5, "from": "ring"},
+  {"mm": [277.9, 33.4, 313.7, 39.7], "w": 35.8, "h": 6.3, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout B 1400-04-003, size B 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 270°",
+  "- **Ink extent:** 0–414 mm across, 19–305 mm up",
+  "- **Outlines:** line 327 rings, 3,105 straight (7,965 mm) / 527 curved (1,003 mm); text 281 rings, 1,837 straight (2,202 mm) / 576 curved (852 mm)",
+  "- **Closed boxes:** 16"
+ ]
+}
